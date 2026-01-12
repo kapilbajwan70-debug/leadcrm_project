@@ -1,0 +1,127 @@
+@media (max-width: 768px) {
+  .marquee-track {
+    animation-duration: 35s;
+  }
+  .section-heading {
+    font-size: 22px;
+    padding: 0 15px;
+  }
+
+  .video-section {
+    padding: 40px 10px;
+  }
+
+  .how-img img {
+    max-height: 130px;
+  }
+
+
+  .testimonial-title {
+    font-size: 28px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .solution-card {
+    padding: 22px;
+  }
+
+  .enrichment-img,
+  .waterfall-img {
+    max-width: 100%;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .crm-title {
+    font-size: 26px;
+  }
+
+  .flow-left,
+  .flow-right,
+  .comment-icon,
+  .bottom-collaboration {
+    display: none;
+  }
+
+  .main-flow-img {
+    max-width: 100%;
+  }
+   .hero-title {
+    font-size: 26px;
+  }
+
+  .hero-banner {
+    min-height: 220px;
+    padding: 30px 20px;
+  }
+}
+
+
+
+@media (max-width: 425px) {
+  .hero-title {
+    font-size: 22px;
+  }
+.cta-hand-img {
+    width: 220px;
+    pointer-events: none;
+  
+}
+.step-number{
+  font-size: 70px;
+}
+.testimonial-title{
+  font-size: 22px;
+  text-align: center;
+}
+.section-title{
+  font-size: 17px;
+}
+.section-subtitle{
+  font-size: 14px;
+}
+.solution-tabs .nav-link{
+  font-size: 14px;
+}
+.info-text {
+  font-size: 13px;
+}
+.bg-danger-sof{
+  font-size: 10px;
+}
+.solution-card h5{
+  font-size: 16px;
+}
+.solution-link{
+  font-size: 16px;
+}
+.crm-title{
+  font-size: 18px;
+}
+.crm-subtitle{
+  font-size: 10px;
+}
+.cta-btn{
+  font-size: 12px;
+}
+.small-title{
+  font-size: 19px;
+}
+.hero-title-1{
+  font-size: 12px;
+  margin-bottom: 133PX;
+}
+.hero-btn{
+  font-size: 14PX;
+}
+.faq-title{
+  font-size: 21PX;
+}
+.faq-accordion .accordion-button{
+  font-size: 14PX;
+}
+}
